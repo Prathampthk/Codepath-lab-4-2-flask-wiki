@@ -1,22 +1,44 @@
 {% extends "main.html" %}
 
 {% block page_name %}
-About Cats on Skis
+About
 {% endblock %}
 
 {% block content %}
-<h3>About Cats on Skis</h3>
 
-<p>
-We love Cats on Skis! This is the absolute best place to find information about cats on skis.
-</p>
+<section class="about-section">
+    <p class="lead-text">
+        Welcome to the ultimate wiki for <strong>cats on skis</strong>! 
+        We're passionate about documenting the thrilling world of feline winter sports.
+    </p>
+</section>
 
-<h3>Your Authors</h3>
+<section class="authors-section">
+    <h2 class="section-title">Meet the Team</h2>
+    
+    <div class="authors-grid">
+        <div class="author-card">
+            <div class="author-image">
+                <img src="{{ url_for('images', image='slalom-sammy') }}" alt="Slalom Sammy">
+            </div>
+            <div class="author-info">
+                <h3>Slalom Sammy</h3>
+                <span class="author-role">Lead Ski Instructor</span>
+                <p>Expert in parallel turns and catnip recovery techniques.</p>
+            </div>
+        </div>
 
-<p>
-Slalom Sammy 
-<img src="{{ url_for('images', image='slalom-sammy') }}">
-</p>
+        <div class="author-card">
+            <div class="author-image">
+                <img src="{{ url_for('images', image='random-cat-skiing') }}" alt="Mystery Racer">
+            </div>
+            <div class="author-info">
+                <h3>Mystery Racer</h3>
+                <span class="author-role">Speed Demon</span>
+                <p>Identity unknown, but their slalom times are legendary.</p>
+            </div>
+        </div>
+    </div>
+</section>
 
 {% endblock %}
-

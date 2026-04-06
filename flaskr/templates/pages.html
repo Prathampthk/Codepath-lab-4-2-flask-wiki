@@ -1,16 +1,23 @@
 {% extends "main.html" %}
 
 {% block page_name %}
-Wiki Pages
+All Pages
 {% endblock %}
 
 {% block content %}
-<h3>Pages contained in this Wiki</h3>
-<ul>
+
+<p class="lead-text">Browse all {{ all_pages|length }} articles in our wiki collection.</p>
+
+<div class="pages-grid">
     {% for page in all_pages %}
-    <li><a href="{{ url_for('pages', name=page) }}">{{page}}</a></li>
+    <a href="{{ url_for('pages', name=page) }}" class="page-card">
+        <div class="page-icon">📄</div>
+        <div class="page-info">
+            <h3>{{ page }}</h3>
+            <span class="page-arrow">→</span>
+        </div>
+    </a>
     {% endfor %}
-</ul>
+</div>
 
 {% endblock %}
-
